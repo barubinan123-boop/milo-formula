@@ -29,7 +29,7 @@ The entry text (999 characters):
 > body, amber lantern carries lit lantern home, rain softens.
 
 Five candidate formulas were drafted and scored in
-[CANDIDATES.md](../CANDIDATES.md); LANTERNLOCK is the best of them.
+[CANDIDATES.md](CANDIDATES.md); LANTERNLOCK is the best of them.
 
 ## Run it
 
